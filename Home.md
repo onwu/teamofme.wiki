@@ -1,3 +1,1 @@
-# Welcome to the teamofme wiki!
-***
-
+![team-of-me](https://www.facebook.com/188447241361201/photos/a.189742787898313.1073741827.188447241361201/189742661231659/?type=3&theater)
